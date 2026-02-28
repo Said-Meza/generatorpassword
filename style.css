@@ -1,0 +1,19 @@
+*{
+    padding: 0; 
+    margin: 0  ;
+    box-sizing: border-box;
+}
+:root{
+    --background--color:#18181b;
+    --second--color:#27272a;
+    --title--color:#52525b;
+    --text--color:#e4e4e7;
+
+}
+
+
+body{
+    background-color: var(--background--color);
+    color: var(--text--color);
+    font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans';
+}
