@@ -10,14 +10,21 @@
     <main class="main container">
       <h3 class="main_title">Password Generator</h3>
 
-      <section class="main_password">
-        <label class="Password"> Uppercase</label>
+        <span class="mensaje_copiado ">✔ Copiado</span>
 
-        <figure class="password_figure">
+
+      <section class="main_password">
+        <label class="Password">PTx1f5DaFX</label>
+
+        
+
+        <figure  class="password_figure">
           <img class="password_img" src="copiar.png" alt="copy" />
         </figure>
+       
+        
       </section>
-
+ 
       <section class="main_form">
         <div class="pass_length">
           <div class="pass_box">
@@ -25,42 +32,52 @@
             <label class="pass_number">10</label>
           </div>
 
-          <input class="range_pass" max="20" type="range" disabled value="10" />
+          <input class="range_pass" max="20" type="range"  value="10" />
         </div>
 
         <form class="form_inputs" action="#">
+
           <div class="form_input">
             <input
+                required
+              value="uppercase"
               class="input_checkbox"
               type="checkbox"
-              name="uppercase"
+              name="caracter"
               id="uppercase"
             />
             <label for="uppercase">Include Uppercase Letters</label>
-          </div>
+         
+        </div>
+
+
           <div class="form_input">
             <input
+              value="lowercase"
               class="input_checkbox"
               type="checkbox"
-              name="Lowercase"
-              id="Lowercase"
+              name="caracter"
+              id="lowercase"
             />
-            <label for="Lowercase">Include Lowercase Letters</label>
+            <label for="lowercase">Include Lowercase Letters</label>
           </div>
+
           <div class="form_input">
             <input
+            value="number"
               class="input_checkbox"
               type="checkbox"
-              name="number"
+              name="caracter"
               id="number"
             />
             <label for="number">Include Numbers</label>
           </div>
           <div class="form_input">
             <input
+             value="symbols"
               class="input_checkbox"
               type="checkbox"
-              name="symbols"
+              name="caracter"
               id="symbols"
             />
             <label for="symbols">Include Symbols</label>
@@ -75,10 +92,8 @@
               <label class="level_type">HARD</label>
 
               <div class="lines">
-                <div class="line line_color"></div>
-                <div class="line line_color"></div>
-                <div class="line line_color"></div>
-                <div class="line line_border"></div>
+                
+                <!-- <div class="line line_border"></div> -->
               </div>
             </div>
             
